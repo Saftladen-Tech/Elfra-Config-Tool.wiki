@@ -65,14 +65,13 @@ OR
 <details>
 <summary><h2> 2. Getting Started & Configure</h2></summary>
 
-Now since you have everything setup, you can start to configure your application and add courses. For now, courses have to be created manually. Down the road this should be done with the [Elfra Config Tool](https://github.com/Saftladen-Tech/Elfra-Config-Tool). 
+Now since you have everything setup, you can start to configure your application and add courses. For now, courses have to be created manually. Down the road this should be done with this Config Tool. 
 
 📂: elfra_config
 
 #### elfra_config
 
-This folder is generated in your Home directory (~/elfra/config) on first start of the container.
-This folder is home to your config.ts file wich is beeing created and edited by the [Elfra Config Tool](https://github.com/Saftladen-Tech/Elfra-Config-Tool)
+
 
 </details>
 
