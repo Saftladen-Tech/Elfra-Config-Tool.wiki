@@ -71,7 +71,8 @@ Now since you have everything setup, you can start to configure your application
 
 #### elfra_config
 
-
+Customize the Framework with your Colors and Logo, Font and Themes. The Tool generates the config.ts file for the E-Learning Framework. 
+For the courses add the Name of the Topics and select a color for the overview at the home page. 
 
 </details>
 
