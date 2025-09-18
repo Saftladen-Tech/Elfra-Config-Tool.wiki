@@ -1,0 +1,88 @@
+# Welcome to the Elfra Config Tool wiki!
+
+> In this wiki, you'll find all of the related documentation of features and sections for configuring E-Learning Framework.
+
+<details>
+<summary><h2> 1. Install</h1></summary>
+
+>
+---
+
+We recommed to download the latest stable release and not use the main branch for your install!
+
+---
+
+#### Method 1: Build it for later re-use of the Image
+
+To Build the current Version use the command:
+
+🛑 _Don't build the container if you haven't created the '.env' file with the correct variables yet!_
+
+> `docker compose build`
+
+This builds the container under the name "Elfra" with the current version as "tag".
+
+To run the container now use this command:
+
+> `docker compose up`
+> \*This will start the latest Version used in docker compose
+
+> `docker compose stop`
+> _Keeps files and mounted volumes_
+
+OR
+
+> `docker compose down`
+> !! If you use "down" the container will also get removed !!
+
+---
+
+#### Method 2: Build and start it
+
+To Build the current Version use the command:
+
+> `docker compose up --build`
+
+This builds the container under the name "Elfra" with the current version as "tag" and also starts it.
+
+Now you can stop/end the container by using
+
+> `docker compose stop`
+> _Keeps files and mounted volumes_
+
+OR
+
+> `docker compose down`
+> !! If you use "down" the container will also get removed !!
+
+---
+
+⚠️ With all methods the image and firsttime mounted volumes will always persist so you can use it later to build other instances!
+
+---
+</details>
+
+<details>
+<summary><h2> 2. Getting Started & Configure</h2></summary>
+
+Now since you have everything setup, you can start to configure your application and add courses. For now, courses have to be created manually. Down the road this should be done with the [Elfra Config Tool](https://github.com/Saftladen-Tech/Elfra-Config-Tool). 
+
+📂: elfra_config
+
+#### elfra_config
+
+This folder is generated in your Home directory (~/elfra/config) on first start of the container.
+This folder is home to your config.ts file wich is beeing created and edited by the [Elfra Config Tool](https://github.com/Saftladen-Tech/Elfra-Config-Tool)
+
+</details>
+
+### FAQ
+
+<details>
+<summary>How do I add courses ?</summary>
+To add courses, you can just create one following the steps [here](https://github.com/Saftladen-Tech/Elfra/wiki/Creating-courses). After you have created on, you need to add it to the "elfra_course" volume inside docker!
+</details>
+<details>
+<summary>How to Style the framework ?</summary>
+If you want to style ELFRA pleas use the [Elfra Config Tool](https://github.com/Saftladen-Tech/Elfra-Config-Tool) to create the configfile with the styling you want!
+</details>
