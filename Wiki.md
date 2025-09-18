@@ -65,13 +65,11 @@ OR
 <details>
 <summary><h2> 2. Getting Started & Configure</h2></summary>
 
-Now since you have everything setup, you can start to configure your application and add courses. For now, courses have to be created manually. Down the road this should be done with this Config Tool. 
-
 📂: elfra_config
 
 #### elfra_config
 
-Customize the Framework with your Colors and Logo, Font and Themes. The Tool generates the config.ts file for the E-Learning Framework. 
+Customize the Framework with your Colors and Logo, Fonts and Themes. The Tool generates the config.ts file for the E-Learning Framework. 
 For the courses add the Name of the Topics and select a color for the overview at the home page. 
 
 </details>
