@@ -83,6 +83,6 @@ For the courses add the Name of the Topics and select a color for the overview a
 To add courses, you can just create one following the steps [here](https://github.com/Saftladen-Tech/Elfra/wiki/Creating-courses). After you have created on, you need to add it to the "elfra_course" volume inside docker!
 </details>
 <details>
-<summary>How to Style the framework ?</summary>
-If you want to style ELFRA pleas use the [Elfra Config Tool](https://github.com/Saftladen-Tech/Elfra-Config-Tool) to create the configfile with the styling you want!
+<summary>How i add the logo?</summary>
+If you want to add your logo please use this!
 </details>
